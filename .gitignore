@@ -1,0 +1,16 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+
+
+
+git 
+.env
+# Ignore all files in migrations folder except __init__.py
+*/migrations/*
+!*/migrations/__init__.py
+
+# Ignore compiled Python files (.pyc)
+*.pyc
+*.cpython-*.pyc
+__pycache__/
